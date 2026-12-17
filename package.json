@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "next": "15.5.9",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "name": "clinica-agente-ia",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "start": "next start",
+    "test": "node --test tests/agent.test.mjs"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
